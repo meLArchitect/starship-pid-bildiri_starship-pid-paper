@@ -1,0 +1,8 @@
+Terim / Term,Kalkış: elle ayarlı,Kalkış: optimize (GA-ACO_R),İniş: elle ayarlı,İniş: optimize (PSO-GWO)
+Takip hatası (IAE) / Tracking error,0.1206,0.1294,1.293,0.6692
+Son durum terimi / Terminal term,0.0006,0.0009,0.2448,0.0171
+max-Q cezası / penalty,0.0,0.0,–,–
+Yakıt / Propellant,0.4936,0.4936,0.3989,0.4066
+Gaz kolu salınımı TV(u) / Throttle activity,0.1369,0.0456,0.3202,0.2551
+Toplam J / Total J,0.7517,0.6694,2.2569,1.3481
+Yakıt terimi hariç / Excluding propellant,0.2581,0.1758,1.858,0.9415
